@@ -1,6 +1,6 @@
 *Bioinformatician · Data Scientist · Pipeline Developer · Comparative Genomics · Deep Learning*
 
-Multi-omics × AI — building reproducible pipelines across genomics, glycomics, and deep learning. Excited about the moment omics layers start talking to each other through unified computational models.
+Multi-omics × AI building reproducible pipelines across genomics, glycomics, and deep learning. Excited about the moment omics layers start talking to each other through unified computational models.
 
 ---
 
