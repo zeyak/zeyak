@@ -1,3 +1,5 @@
+![AI school. Gamified bioinformatics. Six moves of one game teach the steps of an algorithm. Seed, write one word. Box, open one and find two. Apple, join two with one word. Tree, walk from the seed to a leaf. Alien, carry a word into another field. Galaxy, plant a house and find the word between two.](plate-school.png)
+
 # AI school
 
 **Gamified bioinformatics, designed by a researcher and built with an AI agent.**
@@ -8,11 +10,13 @@ Status: in development. A public release and testing with learners are still ahe
 
 ## Play
 
-The first product is the learning app [Let's Go to Mars](https://claude.ai/artifact/CJitKfrAXRPV7FsaSLDxXy). The learner builds and reads a phylogenetic tree with their own words. The app gives one move at a time and keeps every answer.
+The first product is the learning app [Let's Go to Mars](https://claude.ai/artifact/DeSoBvqaGRh3WtEJE5KtHy). The learner builds and reads a phylogenetic tree with their own words. The app gives one move at a time and keeps every answer.
 
 - One self-contained web page
 - No server, no account and no AI inside the app
 - The learner's words stay in their own browser
+
+![Two screens of Let's Go to Mars on a night sky. The first shows the spaceship above Mars with the line "Your spaceship is your home. Below you is Mars. It is yours to build." The second asks "What do you dream about?" and offers two moves, the box and the apple.](plate-game.png)
 
 ## One move per view
 
