@@ -21,6 +21,10 @@ Status: in development, with one author. A public release, outside testing and p
 | **alien** | what does it become elsewhere? | carry a word into another field | copy and change, as in edit distance | a copy carried in from another lineage |
 | **galaxy** | what repeats across them? | plant a house and find the word between two | link several trees by what they share | the pattern across many genomes |
 
+## See it
+
+The vision language is shown as a small book that plays one round of the game on the word agent. One screen shows the agent at work on a real fishing round. [Open the book](https://claude.ai/artifact/XhdMq4TcYF4iBs1X1gtTnJ).
+
 ## How the agent reads a project
 
 The fishing skill treats one project as a database and the six toy models as the query list. Each toy model is a structure with slots, and a catch has to fill those slots with items from the project records. The agent returns a catch table, and the researcher marks each catch as kept or discarded.
