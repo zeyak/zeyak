@@ -12,8 +12,6 @@ This page is drawn in the vision language it describes. Each picture asks one qu
 
 The current work grows from comparative genomics in three directions, a pipeline for genomes, Agent Skills for an AI agent, and a school.
 
-The agent has its own page, the [between DATA DrEAMS project page](between-data-dreams/README.md).
-
 | Building | What it is | State |
 |---|---|---|
 | CompareDiplo | A comparative genomics pipeline for diplomonads that follows gene families across free-living and parasitic species | version 2 in progress, manuscript in preparation |
@@ -36,6 +34,7 @@ The agent has its own page, the [between DATA DrEAMS project page](between-data-
 
 | Project | What it does | Stack | Output |
 |---|---|---|---|
+| [between DATA DrEAMS](between-data-dreams/README.md) | Six Agent Skills and a vision language that equip an AI agent (Claude) for research · reads a project by structure · every finding keeps its source | Agent Skills (SKILL.md), Python | in development |
 | [GenoDiplo](https://github.com/zeyak/GenoDiplo) | End-to-end genome assembly & annotation pipeline · Nanopore → structural annotation → functional annotation → repeat masking · reproduced on 2 independent genomes | Snakemake, Python, Bash | [Scientific Data 2024](https://doi.org/10.1038/s41597-024-03786-9) |
 | [CompareDiplo](https://github.com/zeyak/CompareDiplo) | Comparative genomics pipeline for diplomonads · protein family clustering (OrthoFinder) · functional annotation (InterProScan · EggNOG-mapper · KEGG) · traces evolutionary divergence between free-living & parasitic species | Python, OrthoFinder, KEGG, InterPro | manuscript in preparation |
 | [Deep-Bio](https://github.com/zeyak/Deep-Bio) | Deep learning on 4 biological datasets — anuran acoustics · thyroid diagnostics · protein localization · HIV cleavage sites · FFNN & LSTM · 78%→95% accuracy | TensorFlow, Keras, GPU | M.Sc. Thesis 2018 |
