@@ -10,7 +10,7 @@ Status: in development. A public release and testing with learners are still ahe
 
 ## Play
 
-The first product is the learning app [Let's Go to Mars](https://claude.ai/artifact/DeSoBvqaGRh3WtEJE5KtHy). The learner builds and reads a phylogenetic tree with their own words. The app gives one move at a time and keeps every answer.
+The first product is the learning app [Let's Go to Mars](https://claude.ai/artifact/Eh1u8kjGSt7XE5UYRVutV5). The learner builds and reads a phylogenetic tree with their own words. The app gives one move at a time and keeps every answer.
 
 - One self-contained web page
 - No server, no account and no AI inside the app
@@ -44,7 +44,8 @@ The learner supplies the content and the design supplies the method.
 
 | Item | State |
 |---|---|
-| Let's Go to Mars, versions 5 and 6 | Built and checked in a phone sized browser. Not yet tested with learners. |
+| Let's Go to Mars, the fishing version, with seven worlds from the ship to the alien | Built and played through once in a phone sized browser. Not yet tested with learners. |
+| Let's Go to Mars, the houses version | Built. Kept as an earlier line of the game. |
 | Interaction log per learner, exportable as CSV | Built |
 | Web platform prototype with a landing page, an application flow and a learner dashboard | Built as a prototype. Not deployed. |
 | Short film series, six episodes, one per move | Episode 1 finished in English and Turkish. Episodes 2 to 6 are drafts. |
@@ -56,7 +57,7 @@ The learner supplies the content and the design supplies the method.
 |---|---|
 | October 2026 | A web platform for gamified bioinformatics, through four design versions |
 | November 2026 | The platform becomes a learning app, Let's Go to Mars |
-| December 2026 | Version 6 adds a guided walk, an exportable word table and an extraction round played as a game |
+| December 2026 | The game becomes one path with no menu, and fishing in one's own words becomes the last move |
 
 ## How the AI agent is used
 
