@@ -1,46 +1,34 @@
-*Bioinformatician · Data Scientist · Pipeline Developer · Comparative Genomics · Deep Learning*
+![Zeynep Akdeniz. Bioinformatician, comparative genomics, deep learning, AI agents. What do a genome, a glycan and an agent share?](plates/plate-1-name.png)
 
 Multi-omics × AI building reproducible pipelines across genomics, glycomics, and deep learning. Excited about the moment omics layers start talking to each other through unified computational models.
 
----
+This page is drawn in the vision language it describes. Each picture asks one question of the work, with one toy model and one colour.
 
-## Skills
-
-**Pipeline & Infrastructure**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Snakemake](https://img.shields.io/badge/Snakemake-00B4D8?style=flat-square&logo=snakemake&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white)
-![SLURM](https://img.shields.io/badge/HPC%2FSLURM-555555?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**AI / ML**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![GPU](https://img.shields.io/badge/GPU%20Inference-76B900?style=flat-square&logo=nvidia&logoColor=white)
-
-**Analysis & Visualization**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=flat-square)
-![seaborn](https://img.shields.io/badge/seaborn-3776AB?style=flat-square)
+![A lineage of work, drawn as a tree. 2018 Deep-Bio, deep learning on four biological datasets. 2022 Spironucleus genome. 2024 GenoDiplo and CompareDiplo. 2025 GlyContact. 2026 the agent, a vision language for an AI agent. A side branch for the Bioinformatics Bootcamp.](plates/plate-2-lineage.png)
 
 ---
 
-## Omics Exposure
+## Currently Building
 
-```
-Genomics          ▓▓▓▓▓▓▓▓▓▓
-Proteomics        ▓▓▓▓▓▓▓▓▓░
-Transcriptomics   ▓▓▓▓▓▓▓░░░
-AI / ML           ▓▓▓▓▓▓▓▓░░
-Glycomics         ▓▓▓▓▓░░░░░
-```
+The current work grows from comparative genomics in three directions, a pipeline for genomes, Agent Skills for an AI agent, and a school.
+
+The agent has its own page, the [between DATA DrEAMS project page](between-data-dreams/README.md).
+
+| Building | What it is | State |
+|---|---|---|
+| CompareDiplo | A comparative genomics pipeline for diplomonads that follows gene families across free-living and parasitic species | version 2 in progress, manuscript in preparation |
+| between DATA DrEAMS | Six Agent Skills and a vision language that equip an AI agent (Claude) to read a research project by structure | in development, private repository |
+| AI school | Let's Go to Mars, a learning app that teaches the steps of an algorithm as moves in a game | in development, two versions built |
+
+---
+
+![The toolbox, drawn as four boxes. Pipelines: Python, Snakemake, Bash, Conda, HPC and SLURM, Git. AI and ML: TensorFlow, Keras, scikit-learn, GPU inference. AI agents: Claude, Agent Skills, human in the loop, source tracking. Analysis: Jupyter, pandas, R, matplotlib, seaborn.](plates/plate-3-toolbox.png)
+
+![Units of experience, drawn as seeds out of ten. Genomics 10, proteomics 9, AI and ML 8, transcriptomics 7, glycomics 5.](plates/plate-4-units.png)
+
+![Another view, drawn with the alien. Three pieces of research and what each becomes for a learner. Genome assembly and annotation becomes the Bioinformatics Bootcamp, with 50+ graduates. Machine learning and genome analysis becomes university courses in Uppsala, with 120+ students. A phylogenetic tree becomes Let's Go to Mars, a learning app in development. 1000+ learners reached in Turkey, Sweden and Japan.](plates/plate-5-another-view.png)
+
+![Zoom out, drawn with the galaxy. One gene followed through six questions. The seed is one gene in the Hexamita inflata genome. The box is the gene family it belongs to. The apple is the same family in a parasitic relative. The tree is the tree of that family across diplomonads. The alien is a copy carried in from another lineage. The galaxy is the pattern across many genomes.](plates/plate-6-zoom-out.png)
 
 ---
 
@@ -48,30 +36,22 @@ Glycomics         ▓▓▓▓▓░░░░░
 
 | Project | What it does | Stack | Output |
 |---|---|---|---|
-| [GenoDiplo](https://github.com/zeyak/GenoDiplo) | End-to-end genome assembly & annotation pipeline · Nanopore → structural annotation → functional annotation → repeat masking · reproduced on 2 independent genomes | ![Snakemake](https://img.shields.io/badge/Snakemake-00B4D8?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | [Scientific Data 2024](https://doi.org/10.1038/s41597-024-03786-9) |
-| [CompareDiplo](https://github.com/zeyak/CompareDiplo) | Comparative genomics pipeline for diplomonads · protein family clustering (OrthoFinder) · functional annotation (InterProScan · EggNOG-mapper · KEGG) · traces evolutionary divergence between free-living & parasitic species | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OrthoFinder](https://img.shields.io/badge/OrthoFinder-555555?style=flat-square) ![KEGG](https://img.shields.io/badge/KEGG-E60012?style=flat-square) ![InterPro](https://img.shields.io/badge/InterPro-005B9A?style=flat-square) | manuscript in preparation |
-| [Deep-Bio](https://github.com/zeyak/Deep-Bio) | Deep learning on 4 biological datasets — anuran acoustics · thyroid diagnostics · protein localization · HIV cleavage sites · FFNN & LSTM · 78%→95% accuracy | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![GPU](https://img.shields.io/badge/GPU-76B900?style=flat-square&logo=nvidia&logoColor=white) | M.Sc. Thesis 2018 |
-| [Bioinformatics-Bootcamp](https://github.com/zeyak/Bioinformatics-Bootcamp) | Full curriculum: Python · NGS · Snakemake workflows · comparative genomics · functional annotation · visualisation | ![Snakemake](https://img.shields.io/badge/Snakemake-00B4D8?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) | 50+ graduates |
-
----
-
-## Currently Building
-
-**[Between Data Dreams](https://betweendatadreams.com)** &nbsp;·&nbsp; *private repo · in development*
-
-A gamified bioinformatics learning platform built around the life stages of *Hexamita inflata* — the free-living diplomonad at the centre of my PhD. The learner's journey mirrors the organism: Past (Marsfield School) → Present (Digital Campus) → Future (Between Institute). Real science. Real data. The goal: become a free-living scientist.
+| [GenoDiplo](https://github.com/zeyak/GenoDiplo) | End-to-end genome assembly & annotation pipeline · Nanopore → structural annotation → functional annotation → repeat masking · reproduced on 2 independent genomes | Snakemake, Python, Bash | [Scientific Data 2024](https://doi.org/10.1038/s41597-024-03786-9) |
+| [CompareDiplo](https://github.com/zeyak/CompareDiplo) | Comparative genomics pipeline for diplomonads · protein family clustering (OrthoFinder) · functional annotation (InterProScan · EggNOG-mapper · KEGG) · traces evolutionary divergence between free-living & parasitic species | Python, OrthoFinder, KEGG, InterPro | manuscript in preparation |
+| [Deep-Bio](https://github.com/zeyak/Deep-Bio) | Deep learning on 4 biological datasets — anuran acoustics · thyroid diagnostics · protein localization · HIV cleavage sites · FFNN & LSTM · 78%→95% accuracy | TensorFlow, Keras, GPU | M.Sc. Thesis 2018 |
+| [Bioinformatics-Bootcamp](https://github.com/zeyak/Bioinformatics-Bootcamp) | Full curriculum: Python · NGS · Snakemake workflows · comparative genomics · functional annotation · visualisation | Snakemake, Python, Jupyter | 50+ graduates |
 
 ---
 
 ## On My Radar
 
-| Area | Why |
+| Area | How it grows from the work above |
 |---|---|
-| Spatial transcriptomics | Gene expression mapped to tissue coordinates |
-| Single-cell multi-omics | scRNA-seq · scATAC-seq · CITE-seq at cell-type resolution |
-| Biological foundation models | ESM · Evo · Nucleotide Transformer |
-| Multimodal AI integration | Merging omics layers with clinical data |
-| Drug target discovery | Multi-omics pipelines for target ID & biomarker stratification |
+| Agent Skills for multi-omics | The same six questions asked of genomics, transcriptomics, proteomics and glycomics data inside one project |
+| Source tracking for agent work | Every output of an agent traceable to a file, as in the fishing tables |
+| Biological foundation models | ESM, Evo and Nucleotide Transformer as tools an agent can call inside a pipeline |
+| Single-cell and spatial omics | Units and borders at the scale of cells and tissues |
+| Drug target discovery | Comparative genomics pipelines turned toward target and biomarker questions |
 
 ---
 
@@ -93,5 +73,5 @@ A gamified bioinformatics learning platform built around the life stages of *Hex
 </div>
 
 <div align="center">
-<sub>Gothenburg, Sweden &nbsp;·&nbsp; Last updated April 2026</sub>
+<sub>Gothenburg, Sweden &nbsp;·&nbsp; Last updated December 2026</sub>
 </div>
