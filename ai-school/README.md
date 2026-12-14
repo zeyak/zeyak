@@ -1,4 +1,4 @@
-![AI school. Gamified bioinformatics. Six moves of one game teach the steps of an algorithm. Seed, write one word. Box, open one and find two. Apple, join two with one word. Tree, walk from the seed to a leaf. Alien, carry a word into another field. Galaxy, plant a house and find the word between two.](plate-school.png)
+![AI school, an algorithm you can walk through. One tree that only splits in two carries the six moves. Seed at the root, write one word. Box at the first split, open one and find two. Apple at a join, join two with one word. Tree as the green path, walk from the seed to a leaf. Alien, carry a word into another field. Galaxy, a second tree linked by the word between two.](plate-school.png)
 
 # AI school
 
