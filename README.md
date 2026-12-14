@@ -35,6 +35,7 @@ The current work grows from comparative genomics in three directions, a pipeline
 | Project | What it does | Stack | Output |
 |---|---|---|---|
 | [between DATA DrEAMS](between-data-dreams/README.md) | Six Agent Skills and a vision language that equip an AI agent (Claude) for research · reads a project by structure · every finding keeps its source | Agent Skills (SKILL.md), Python | in development |
+| [AI school](ai-school/README.md) | Let's Go to Mars, a learning app that teaches the steps of an algorithm as moves in a game · the learner builds a phylogenetic tree with their own words | one web page, no server | in development |
 | [GenoDiplo](https://github.com/zeyak/GenoDiplo) | End-to-end genome assembly & annotation pipeline · Nanopore → structural annotation → functional annotation → repeat masking · reproduced on 2 independent genomes | Snakemake, Python, Bash | [Scientific Data 2024](https://doi.org/10.1038/s41597-024-03786-9) |
 | [CompareDiplo](https://github.com/zeyak/CompareDiplo) | Comparative genomics pipeline for diplomonads · protein family clustering (OrthoFinder) · functional annotation (InterProScan · EggNOG-mapper · KEGG) · traces evolutionary divergence between free-living & parasitic species | Python, OrthoFinder, KEGG, InterPro | manuscript in preparation |
 | [Deep-Bio](https://github.com/zeyak/Deep-Bio) | Deep learning on 4 biological datasets — anuran acoustics · thyroid diagnostics · protein localization · HIV cleavage sites · FFNN & LSTM · 78%→95% accuracy | TensorFlow, Keras, GPU | M.Sc. Thesis 2018 |
