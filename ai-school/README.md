@@ -16,7 +16,7 @@ The first product is the learning app [Let's Go to Mars](https://claude.ai/artif
 - No server, no account and no AI inside the app
 - The learner's words stay in their own browser
 
-![Two screens of Let's Go to Mars on a night sky. The first shows the spaceship above Mars with the line "Your spaceship is your home. Below you is Mars. It is yours to build." The second asks "What do you dream about?" and offers two moves, the box and the apple.](plate-game.png)
+![The cover of Let's Go to Mars on a night sky. A small grey ship floats above the word MARS. Under it the game asks "what do you dream?" and one word is typed in, agent.](plate-game.png)
 
 ## One move per view
 
