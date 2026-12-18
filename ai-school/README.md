@@ -1,90 +1,29 @@
-![AI school, an algorithm you can walk through. One tree that only splits in two carries the six moves. Seed at the root, write one word. Box at the first split, open one and find two. Apple at a join, join two with one word. Tree as the green path, walk from the seed to a leaf. Alien, a small ship that carries a word from this tree to another. Galaxy, other trees on gold rings around one word in the middle.](plate-school.png)
+![AI school, gamified bioinformatics, in development. The toy models drawn as one family tree. A grey ship at the root. One branch leads through a fuchsia ring to an orange seed, a red apple and a gold galaxy. The other branch leads to a blue box and a green tree.](plate-school.png)
 
-# AI school
+# Let's Go to Mars
 
-**Gamified bioinformatics, designed by a researcher and built with an AI agent.**
+Let's Go to Mars is the gamified bioinformatics program of AI school. It runs on and off screen and uses the toy models of [Objects to think with](../objects-to-think-with/README.md) as its language.
 
-AI school teaches abstract thinking, with bioinformatics as the first subject. It turns an algorithm into a space a person can move through.
+![The program as a phylogenetic tree. One ancestral node splits through four layers, evolution, code, bioinformatics and research. One path from the ancestral node to one leaf is drawn in green and marked as a career pathway, one path chosen step by step. A blue box with an arrow to the right, zoom in, one opens into two, towards the detail. A red apple with an arrow to the left, zoom out, two join into one, back to the ancestor.](plate-program.png)
 
-Status: in development. A public release and testing with learners are still ahead.
+The program is built as a phylogenetic tree. It starts from one evolutionary story at the ancestral node and returns to it from four perspectives, evolution, code, bioinformatics and research, each at a greater depth. The box zooms in, where one opens into two. The apple zooms out, where two join into one.
 
-## Play
+Each learner chooses one path through the tree. The path works like a metabolic pathway, one route through a network of possible steps. The path a learner has taken is also the evaluation. It shows the skills that learner chose and built, as a career pathway.
 
-The first product is the learning app [Let's Go to Mars](https://claude.ai/artifact/Eh1u8kjGSt7XE5UYRVutV5). The learner builds and reads a phylogenetic tree with their own words. The app gives one move at a time and keeps every answer.
+The lessons follow two genomics pipelines, [GenoDiplo](https://github.com/zeyak/GenoDiplo) and [CompareDiplo](https://github.com/zeyak/CompareDiplo), built for the genome of Hexamita inflata (Akdeniz et al. 2025). The program has been developed and taught in bioinformatics bootcamps since 2022, without AI. In 2027 it meets AI, which enters at the ancestral node as a new way of programming.
 
-- One self-contained web page
-- No server, no account and no AI inside the app
-- The learner's words stay in their own browser
+![The cover of Let's Go to Mars on a night sky. A small grey ship floats above the word MARS. Under it the game asks "what do you dream?" and the answer typed in is AI agent.](plate-game.png)
 
-![The cover of Let's Go to Mars on a night sky. A small grey ship floats above the word MARS. Under it the game asks "what do you dream?" and one word is typed in, agent.](plate-game.png)
+On screen the program opens as a microworld for tree thinking (Papert 1980). The learner answers one question at a time and builds a tree from their own words. The seed, the box and the apple are objects to think with.
 
-## One move per view
+![On the left a blue box opens one into two, the planner, top down. On the right two red units join under one apple, the bricoleur, bottom up. Between them stands a green tree.](plate-literature.png)
 
-Each toy model is one view of the game with one colour and one allowed move. The moves are the steps of the algorithm.
+Turkle and Papert (1990) call these two styles the planner and the bricoleur, and treat both as complete.
 
-| Toy model | The only move | Algorithm underneath | Meaning in phylogenetics |
-|---|---|---|---|
-| seed | Name one word | Choose a root | The ancestor, the root of the tree |
-| box | Open one word into two | Top-down binary splitting | A split and the trait that separates two lineages |
-| apple | Join two words under one | Bottom-up agglomerative clustering | Joining the nearest pair (UPGMA by hand) |
-| tree | Walk from the seed to a leaf | Root-to-leaf paths | A lineage, and what all descendants share |
-| alien | Carry a word to another field and change it | Copy and modify (edit distance) | Mutation, gene duplication, transfer |
-| galaxy | Link several trees | Trees linked by shared labels | Homologs, groups inside groups |
+AI school is the applied program of between DATA DrEAMS. The program has run with students since 2022, and the on-screen part is in development.
 
-## The idea
+Akdeniz Z et al. (2025). The expanded genome of Hexamita inflata, a free-living diplomonad. Scientific Data 12, 192. [doi.org/10.1038/s41597-025-04514-x](https://doi.org/10.1038/s41597-025-04514-x)
+<br>Papert S (1980). Mindstorms. Basic Books.
+<br>Turkle S, Papert S (1990). Epistemological pluralism. Signs. [doi.org/10.1086/494648](https://doi.org/10.1086/494648)
 
-The learner supplies the content and the design supplies the method.
-
-- An algorithm is a way of seeing, and each step becomes one view
-- The learner meets one question at a time, and every answer is kept as written
-- The learner writes their own words, so the method is learned on material that matters to them
-- Every word is stored with the word it came from, which gives a small association graph per learner
-
-## What exists today
-
-| Item | State |
-|---|---|
-| Let's Go to Mars, the fishing version, with seven worlds from the ship to the alien | Built and played through once in a phone sized browser. Not yet tested with learners. |
-| Let's Go to Mars, the houses version | Built. Kept as an earlier line of the game. |
-| Interaction log per learner, exportable as CSV | Built |
-| Web platform prototype with a landing page, an application flow and a learner dashboard | Built as a prototype. Not deployed. |
-| Short film series, six episodes, one per move | Episode 1 finished in English and Turkish. Episodes 2 to 6 are drafts. |
-| The alien move as play, further algorithms, a phone app | Planned |
-
-## How it grew
-
-| When | Step |
-|---|---|
-| October 2026 | A web platform for gamified bioinformatics, through four design versions |
-| November 2026 | The platform becomes a learning app, Let's Go to Mars |
-| December 2026 | The game becomes one path with no menu, and fishing in one's own words becomes the last move |
-
-## How the AI agent is used
-
-Every page, app version and film was produced by directing an AI agent (Claude). The author designs the method, sets the rules and reviews each output.
-
-- The agent works from Agent Skills, so every output follows one method
-- Every change is saved as a new version beside the old one
-- Extracted material carries its source file, its date and a note on who wrote it
-
-## Link to research
-
-The author is a computational biologist working in comparative genomics and molecular evolution. The game carries the core operations of that field into a form anyone can play.
-
-- Splits, joins, lineages, shared ancestry and transfer are the moves of the game
-- The same operations sit under decision trees, hierarchical clustering and tree traversal in machine learning
-
-## Honest limits
-
-- No learner testing yet and no evidence of learning outcomes.
-- Data stays in one browser. There is no account, server or analytics in the app.
-- The link between the game and AI models is a set of proposals.
-
-## Related
-
-- [between DATA DrEAMS](../between-data-dreams/README.md), the Agent Skills and the vision language behind this project
-- Back to [Zeynep Akdeniz](../README.md)
-
-## Licence
-
-To be decided before the first public release.
+[Objects to think with](../objects-to-think-with/README.md) · [Zeynep Akdeniz](../README.md)
