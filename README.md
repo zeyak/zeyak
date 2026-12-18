@@ -36,5 +36,5 @@ Multi-omics × AI building reproducible pipelines across genomics, glycomics, an
 </div>
 
 <div align="center">
-<sub>Gothenburg, Sweden &nbsp;·&nbsp; Last updated December 2026</sub>
+<sub>ORCID <a href="https://orcid.org/0000-0002-5279-6077">0000-0002-5279-6077</a> &nbsp;·&nbsp; Gothenburg, Sweden &nbsp;·&nbsp; Last updated December 2026</sub>
 </div>
